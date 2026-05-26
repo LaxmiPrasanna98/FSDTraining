@@ -1,3 +1,8 @@
 This is text1 file
 this by feature1
+<<<<<<< HEAD
 this is prasanna
+=======
+this is prasanna
+this is by me
+>>>>>>> feature1
